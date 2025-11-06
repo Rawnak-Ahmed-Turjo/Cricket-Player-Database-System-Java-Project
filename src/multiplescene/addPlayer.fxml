@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="977.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="multiplescene.AddPlayerController">
+   <children>
+      <VBox layoutX="35.0" layoutY="61.0" prefHeight="258.0" prefWidth="314.0" spacing="15.0">
+         <children>
+            <Label lineSpacing="555.0" text="Enter player name:" />
+            <Label lineSpacing="555.0" text="Enter country name:" />
+            <Label lineSpacing="555.0" text="Enter age: " />
+            <Label lineSpacing="555.0" text="Enter height" />
+            <Label lineSpacing="555.0" text="Enter club name:" />
+            <Label lineSpacing="555.0" text="Enter position:" />
+            <Label lineSpacing="555.0" text="Enter jersey number (Put 0 if jersey number is empty field):" />
+            <Label lineSpacing="555.0" text="Enter weekly salary:" />
+         </children>
+      </VBox>
+      <VBox layoutX="368.0" layoutY="61.0" prefHeight="258.0" prefWidth="479.0" spacing="7.0">
+         <children>
+            <TextField fx:id="nameField" />
+            <TextField fx:id="countryField" />
+            <TextField fx:id="ageField" />
+            <TextField fx:id="heightField" />
+            <TextField fx:id="clubField" />
+            <TextField fx:id="positionField" />
+            <TextField fx:id="jerseyField" />
+            <TextField fx:id="salaryField" />
+         </children>
+      </VBox>
+      <Button layoutX="432.0" layoutY="374.0" mnemonicParsing="false" onAction="#onAddPlayerClicked" prefHeight="26.0" prefWidth="141.0" text=" Add Player" />
+      <Button layoutX="809.0" layoutY="428.0" mnemonicParsing="false" onAction="#onBackButtonClicked" prefHeight="26.0" prefWidth="66.0" text="Back" />
+      <Label layoutX="398.0" layoutY="25.0" text="Add Player to Database">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="977.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="multiplescene.SearchPlayerController">
+   <children>
+      <Button mnemonicParsing="false" onAction="#byPlayerNameAction" text="By Player Name" />
+      <Button mnemonicParsing="false" onAction="#byClubandCountryAction" text="By Club and Country" />
+      <Button mnemonicParsing="false" onAction="#byPositionAction" text="By Position" />
+      <Button mnemonicParsing="false" onAction="#bySalaryRangeAction" text="By Salary Range" />
+      <Button mnemonicParsing="false" onAction="#byCountrywisePlayerCountAction" text="Country-wise player count" />
+      <Button mnemonicParsing="false" onAction="#backToMainMenuAction" text="Back to Main Menu" />
+   </children>
+   <padding>
+      <Insets top="70.0" />
+   </padding>
+</VBox>

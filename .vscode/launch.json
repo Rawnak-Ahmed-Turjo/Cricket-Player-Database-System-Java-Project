@@ -1,0 +1,40 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "login.Main",
+            "projectName": "2205055_4f56cecd",
+            "vmArgs": " --module-path D:\\Projects\\javafx-sdk-21.0.5\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media,javafx.swing,javafx.web,javafx.swt,javafx.base"
+
+        },
+        {
+            "type": "java",
+            "name": "Server",
+            "request": "launch",
+            "mainClass": "login.Server",
+            "projectName": "2205055_4f56cecd"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "multiplescene.Main",
+            "projectName": "2205055_4f56cecd",
+            "vmArgs": " --module-path D:\\Projects\\javafx-sdk-21.0.5\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media,javafx.swing,javafx.web,javafx.swt,javafx.base"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "multiplescene.Main",
+            "projectName": "TestJavaFX_25cf2424",
+            "vmArgs": " --module-path D:\\Projects\\javafx-sdk-21.0.5\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media,javafx.swing,javafx.web,javafx.swt,javafx.base"
+        }
+    ]
+}
